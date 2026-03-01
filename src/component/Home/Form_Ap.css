@@ -1,0 +1,66 @@
+
+
+/* Apply Job Modal Styling */
+.modal-content {
+  /* background-image: url("bg.jpg");
+  background-size: cover; */
+    background: linear-gradient(135deg, #cad0ff, #0e4260);
+  /* background-color: #ffffff; */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 30px;
+  border: 1px solid black;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+  font-weight: bold;
+  color: #333;
+}
+
+h4 {
+  margin-top: 20px;
+  font-weight: 600;
+  color: #555;
+}
+
+.form-control,
+.form-select {
+  border-radius: 0px;
+  padding: 10px;
+  border: 1px solid #ced4da;
+}
+
+.form-control:focus,
+.form-select:focus {
+  box-shadow: none;
+  border-color: #764ba2;
+}
+
+button {
+  border-radius: 0px;
+  padding: 10px 20px;
+  font-weight: bold;
+}
+
+button:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.progress {
+  height: 25px;
+  background-color: #e9ecef;
+}
+
+.progress-bar {
+  background-color: #764ba2;
+  background-size: cover;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .apply-form {
+    padding: 20px;
+  }
+}
+

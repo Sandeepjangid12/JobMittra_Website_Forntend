@@ -1,0 +1,80 @@
+.help-container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.help-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+.help-header h2 {
+  margin-bottom: 10px;
+  color: #222;
+}
+.help-header input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+.faq-section {
+  margin: 20px 0;
+}
+.faq-item {
+  background: #f9f9f9;
+  margin-bottom: 12px;
+  padding: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1px solid #eee;
+  transition: 0.3s;
+}
+.faq-item:hover {
+  background: #f1f5ff;
+}
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.faq-question h4 {
+  margin: 0;
+  font-size: 16px;
+  color: #333;
+}
+.faq-answer {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+
+.contact-support {
+  margin-top: 30px;
+  padding: 20px;
+  text-align: center;
+  background: #eef5ff;
+  border-radius: 8px;
+}
+.contact-support h4 {
+  margin-bottom: 10px;
+}
+.contact-support a {
+  color: #007bff;
+  text-decoration: none;
+}
+.chat-btn {
+  margin-top: 10px;
+  background: #007bff;
+  color: #fff;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.chat-btn:hover {
+  background: #0056b3;
+}

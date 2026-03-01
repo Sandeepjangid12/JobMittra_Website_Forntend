@@ -1,0 +1,436 @@
+/* ========================
+   PROFILE LAYOUT
+======================== */
+
+/* Global font style */
+body, input, textarea, select, button, p, h1, h2, h3, h4, h5, h6, span, label, div {
+  /* font-family: 'cursive', sans-serif; */
+  font-family: "Montserrat", sans-serif;
+}
+
+button.btn.btn-primary.btn-sm {
+    border: none;
+}
+
+
+
+.profile-layout {
+  display: flex;
+  flex-direction: column;
+  background: #f4f6f9;
+  /* font-family: "Segoe UI", Arial, sans-serif; */
+  min-height: 100vh;
+}
+
+/* ========================
+   CARD STYLES
+======================== */
+.profile-card {
+  background: #fff;
+  border-radius: 4px;
+  margin: 1rem 0;
+  padding: 1rem;
+  padding-bottom: 1.8rem;
+  overflow: hidden;
+  position: relative;
+}
+
+/* ========================
+   COVER PIC
+======================== */
+.cover-pic-wrapper {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  background: #e5e7eb;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.cover-pic {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cover-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  color: #555;
+}
+
+.cover-btn {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  margin-left: 5px;
+}
+
+/* ========================
+   PROFILE PIC
+======================== */
+.profile-pic-wrapper {
+  width: 100px;
+  text-align: center;
+}
+
+.profile-pic {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.profile-placeholder {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #253c69;
+  color: #fff;
+  font-size: 32px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* ========================
+   MAIN CONTENT
+======================== */
+.main-content {
+  background: #fff;
+  /* border-radius: 12px; */
+  padding: 1.5rem;
+}
+
+/* ========================
+   TABS
+======================== */
+
+
+/* ========================
+   TAB CONTENT
+======================== */
+.tab-content {
+  background: #fff;
+  padding: 1.2rem;
+  /* border-radius: 10px; */
+  font-size: 14px;
+}
+
+.tab-content h2,
+.tab-content h3,
+.tab-content h5,
+.tab-content h6 {
+  
+  font-weight: bold;
+  color: #253c69;
+}
+
+/* ========================
+   BADGES & SKILLS
+======================== */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  padding: 6px 10px;
+  /* border-radius: 20px !important; */
+}
+
+.badge.bg-success {
+  background: #16a34a !important;
+}
+
+.badge.bg-primary {
+  background: #253c69 !important;
+}
+
+/* ========================
+   BUTTONS
+======================== */
+.btn {
+  border-radius: 6px;
+}
+
+.btn.save {
+  background: #49879f;
+  color: #fff;
+}
+
+/* ========================
+   RESPONSIVE
+======================== */
+@media (max-width: 768px) {
+  .profile-layout {
+    padding: 0.5rem;
+  }
+
+  .d-flex {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+  }
+
+  .profile-pic-wrapper {
+    margin-bottom: 1rem;
+  }
+
+  .tabs {
+    flex-wrap: wrap;
+  }
+}
+
+
+.timeline {
+  position: relative;
+  margin-left: 20px;
+  padding-left: 20px;
+  border-left: 2px dashed #0b968f;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -28px;
+
+  width: 15px;
+  height: 15px;
+  background-color:blue;
+  border-radius: 50%;
+  
+  border: 2px solid #fff;
+}
+.timeline-dot-1 {
+  position: absolute;
+  left: -28px;
+
+  width: 15px;
+  height: 15px;
+  background-color:red;
+  border-radius: 50%;
+  
+  border: 2px solid #fff;
+}
+.timeline-dot-2 {
+  position: absolute;
+  left: -28px;
+
+  width: 15px;
+  height: 15px;
+  background-color:green;
+  border-radius: 50%;
+  
+  border: 2px solid #fff;
+}
+
+
+.timeline-content {
+  background: #f8f9fa;
+  /* padding: 15px; */
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.notice {
+  background-color: #fff3cd; /* light warning background */
+}
+
+.border-warning {
+  border-color: #ffeeba !important;
+}
+
+.border-dashed {
+  border-style: dashed;
+}
+
+.h-5px {
+  height: 5px;
+}
+
+.page_speed_934437292 {
+  background-color: #198754 !important; /* green for progress */
+}
+
+.tooltip-container {
+  cursor: pointer;
+}
+
+.btn {
+  cursor: pointer;
+}
+
+
+.tab-content input,
+.tab-content select,
+.tab-content textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border: 0.6px solid #1d0404;
+  /* border-radius: 8px; */
+  font-size: 15px;
+  background: #f9f9f9;
+  transition: all 0.3s ease;
+}
+
+
+
+/* .profile-details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  gap: 20px 40px; 
+  margin-top: 15px;
+}
+
+.detail-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.detail-box .label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #000;
+  margin: 0;
+}
+
+.detail-box .value {
+  font-size: 14px;
+  color: #555;
+  margin: 2px 0 0 0;
+} */
+.profile-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #253c69;
+}
+.profile-details-xr {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 columns layout */
+  gap: 20px 40px;
+  margin-top: 15px;
+}
+
+.profile-details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 3 columns layout */
+  gap: 20px 40px;
+  margin-top: 15px;
+}
+
+.detail-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.detail-box .label {
+  font-weight: 600;
+  font-size: 14px;
+  color: #000;
+  margin: 0;
+}
+
+.detail-box .value {
+  font-size: 14px;
+  color: #555;
+  margin: 3px 0 0 0;
+}
+
+.upload-btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  background-color: #253c69;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: fit-content;
+}
+
+.upload-btn:hover {
+  background-color: #1c2e52;
+}
+
+
+
+
+.edu-details {
+  
+  background: #fff;
+}
+
+.edu-details strong {
+  
+  color: #333;
+  display: block;
+  font-size: 0.9rem;
+}
+
+.edu-details div {
+  color: #555;
+  font-size: 0.9rem;
+}
+.edu-details strong {
+  color: #333;
+  font-size: 0.9rem;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.edu-details div {
+  color: #555;
+  font-size: 0.9rem;
+}
+
+
+.tabs {
+  width: 50rem;
+  display: flex;
+  gap: 5px;
+  background: #3e5a90; /* Blue background like screenshot */
+  padding: 10px 15px 0 15px;
+  border-radius: 6px 6px 0 0;
+}
+
+.tab {
+  background: transparent;
+  color: white;
+  font-weight: 500;
+  border: none;
+  outline: none;
+  padding: 10px 20px;
+  border-radius: 6px 6px 0 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.tab.active {
+  background: white;
+  color: #374151; /* Dark text for active tab */
+}
+
+.tab:not(.active):hover {
+  background: rgba(255, 255, 255, 0.2); /* hover effect */
+}
+
+
+
+
+
+
+
